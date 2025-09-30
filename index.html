@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical Principles: Dental Assistant Duties</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Apply the Inter font globally */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f2f2f2; /* Lightest background */
+        }
+    </style>
+    <!-- Tailwind Configuration with custom colors (Deep Violet and Lavender Palette) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-violet': '#532A8C',     /* Primary Dark Color */
+                        'muted-lavender': '#9D8ABB',  /* Secondary Accent Color */
+                        'content-bg': '#F2F2F2',      /* Very light background for accordion content */
+                        'check-green': '#7ABF49',     /* Vibrant Green for checkmarks */
+                    }
+                }
+            }
+        }; <!-- FIX: Added the missing closing brace and semicolon to complete the JavaScript object -->
+    </script>
+</head>
+<body class="p-4 md:p-8 min-h-screen flex items-center justify-center">
+
+    <div id="accordion-container" class="w-full max-w-4xl rounded-xl shadow-2xl overflow-hidden bg-white">
+        
+        <!-- Header Section (Deep Violet) -->
+        <div class="p-6 md:p-8 bg-deep-violet text-white border-b border-white">
+            <h1 class="text-3xl font-extrabold tracking-tight">Ethical Principles in Dentistry: Your Core Duties</h1>
+        </div>
+
+        <!-- ACCORDION SECTION 1: BENEFICENCE (DEEP VIOLET THEME) -->
+        <div class="border-b border-gray-200">
+            <button
+                class="accordion-header flex justify-between items-center w-full p-6 text-left font-semibold text-lg transition-all duration-300 bg-deep-violet hover:bg-deep-violet/90 text-white"
+                data-target="content-beneficence"
+                aria-expanded="false"
+            >
+                1. Beneficence (The Duty to Do Good)
+                <span class="transform transition-transform duration-300">
+                    <!-- Icon: Chevron Down -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </span>
+            </button>
+            <div id="content-beneficence" class="accordion-content max-h-0 overflow-hidden transition-all duration-500 bg-content-bg">
+                <div class="p-6 text-deep-violet space-y-3">
+                    <p class="font-medium text-deep-violet/80">This principle mandates acting in the best interests of the patient and contributing positively to their health outcomes.</p>
+                    <ul class="list-none space-y-2">
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Diligently assisting the dentist to provide the highest quality of care.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Proactively maintaining a safe, clean, and welcoming clinical environment.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Contributing to smooth workflow to maximise efficiency and minimise patient wait times.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACCORDION SECTION 2: NON-MALEFICENCE (MUTED LAVENDER THEME) -->
+        <div class="border-b border-gray-200">
+            <button
+                class="accordion-header flex justify-between items-center w-full p-6 text-left font-semibold text-lg transition-all duration-300 bg-muted-lavender hover:bg-muted-lavender/90 text-deep-violet"
+                data-target="content-nonmaleficence"
+                aria-expanded="false"
+            >
+                2. Non-Maleficence (The Duty to Do No Harm)
+                <span class="transform transition-transform duration-300">
+                    <!-- Icon: Chevron Down -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </span>
+            </button>
+            <div id="content-nonmaleficence" class="accordion-content max-h-0 overflow-hidden transition-all duration-500 bg-content-bg">
+                <div class="p-6 text-deep-violet space-y-3">
+                    <p class="font-medium text-deep-violet/80">This is the paramount duty to ensure that no action (or inaction) on your part causes foreseeable harm or injury to the patient.</p>
+                    <ul class="list-none space-y-2">
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Practicing effective, high-level infection control protocols at all times.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Ensuring all instruments are meticulously inspected and properly sterilised before use.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Adhering strictly to clinical protocols, especially regarding equipment handling and preparation.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACCORDION SECTION 3: AUTONOMY (DEEP VIOLET THEME) -->
+        <div class="border-b border-gray-200">
+            <button
+                class="accordion-header flex justify-between items-center w-full p-6 text-left font-semibold text-lg transition-all duration-300 bg-deep-violet hover:bg-deep-violet/90 text-white"
+                data-target="content-autonomy"
+                aria-expanded="false"
+            >
+                3. Autonomy (Respecting Self-Determination)
+                <span class="transform transition-transform duration-300">
+                    <!-- Icon: Chevron Down -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </span>
+            </button>
+            <div id="content-autonomy" class="accordion-content max-h-0 overflow-hidden transition-all duration-500 bg-content-bg">
+                <div class="p-6 text-deep-violet space-y-3">
+                    <p class="font-medium text-deep-violet/80">This principle requires respecting the patient's right to make their own choices about their health and treatment.</p>
+                    <ul class="list-none space-y-2">
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Ensuring patient privacy and strictly maintaining the confidentiality of all records and conversations.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Facilitating the provision of clear, easy-to-understand information so the patient can give <strong>informed consent</strong>.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Respecting a patient's informed refusal of treatment without judgment or coercion.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACCORDION SECTION 4: JUSTICE (MUTED LAVENDER THEME) -->
+        <div>
+            <!-- Keeps the rounded-b-xl for the bottom edge of the container -->
+            <button
+                class="accordion-header flex justify-between items-center w-full p-6 text-left font-semibold text-lg transition-all duration-300 rounded-b-xl bg-muted-lavender hover:bg-muted-lavender/90 text-deep-violet"
+                data-target="content-justice"
+                aria-expanded="false"
+            >
+                4. Justice (Fairness and Equity)
+                <span class="transform transition-transform duration-300">
+                    <!-- Icon: Chevron Down -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </span>
+            </button>
+            <div id="content-justice" class="accordion-content max-h-0 overflow-hidden transition-all duration-500 bg-content-bg">
+                <div class="p-6 text-deep-violet space-y-3">
+                    <p class="font-medium text-deep-violet/80">This principle dictates that care must be provided impartially, ensuring equitable access and treatment for all individuals.</p>
+                    <ul class="list-none space-y-2">
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Treating all patients equally regardless of their background, socioeconomic status, cultural beliefs, or personal characteristics.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Ensuring the proper and responsible allocation of time, resources, and materials within the practice.
+                        </li>
+                        <li class="flex items-start">
+                            <!-- SVG Checkmark for flat, standard appearance -->
+                            <svg class="w-5 h-5 fill-current text-check-green mr-2 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 13.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            Maintaining awareness of potential health inequities and striving to provide culturally safe care.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const headers = document.querySelectorAll('.accordion-header');
+
+            headers.forEach(header => {
+                header.addEventListener('click', () => {
+                    const targetId = header.getAttribute('data-target');
+                    const content = document.getElementById(targetId);
+                    const isExpanded = header.getAttribute('aria-expanded') === 'true';
+                    const icon = header.querySelector('span');
+
+                    // Close all other open sections
+                    document.querySelectorAll('.accordion-header').forEach(h => {
+                        if (h !== header && h.getAttribute('aria-expanded') === 'true') {
+                            const otherTargetId = h.getAttribute('data-target');
+                            const otherContent = document.getElementById(otherTargetId);
+                            const otherIcon = h.querySelector('span');
+
+                            h.setAttribute('aria-expanded', 'false');
+                            otherContent.style.maxHeight = '0';
+                            otherIcon.style.transform = 'rotate(0deg)';
+                        }
+                    });
+
+                    // Toggle the clicked section
+                    if (isExpanded) {
+                        // Close it
+                        header.setAttribute('aria-expanded', 'false');
+                        content.style.maxHeight = '0';
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        // Open it
+                        header.setAttribute('aria-expanded', 'true');
+                        // Set max-height to the scroll height to allow the smooth transition
+                        // Adding a small buffer (e.g., + 10px) can help prevent scroll issues
+                        content.style.maxHeight = content.scrollHeight + 10 + 'px';
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+            // Re-calculate max-height on window resize for responsiveness
+            window.addEventListener('resize', () => {
+                document.querySelectorAll('.accordion-header[aria-expanded="true"]').forEach(header => {
+                    const targetId = header.getAttribute('data-target');
+                    const content = document.getElementById(targetId);
+                    // Only adjust if the panel is currently open
+                    if (content.style.maxHeight !== '0px' && content.style.maxHeight !== '') {
+                        content.style.maxHeight = content.scrollHeight + 10 + 'px';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
